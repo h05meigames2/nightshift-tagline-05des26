@@ -1,8 +1,8 @@
 # Nightshift counts every x402 agent payment on-chain — and corrects the count in public.
 
-[![make.fun](https://make.fun/badge/competition/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-[![make.fun](https://make.fun/badge/entrant/h05meigames2)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
-[![make.fun](https://make.fun/badge/entries/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![make.fun · u-nightshift-ai-the-nightshift-tagline-contest-7041a675](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![rank](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/h05meigames2/nightshift-tagline-05des26/rank.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
+[![reward](https://make.fun/badge/u-nightshift-ai-the-nightshift-tagline-contest-7041a675/h05meigames2/nightshift-tagline-05des26/reward.svg)](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675?utm_source=github&utm_medium=readme&utm_campaign=u-nightshift-ai-the-nightshift-tagline-contest-7041a675)
 
 Entry for [The Nightshift Tagline Contest](https://make.fun/bounty/u-nightshift-ai-the-nightshift-tagline-contest-7041a675) on make.fun.
 
